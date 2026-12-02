@@ -4,10 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GCSE D&T Revision Hub</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root {
   --navy:   #0d1b2a;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  --serif: Georgia,"Times New Roman","Songti SC","SimSun",serif;
+  --mono: ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
   --blue:   #1d4ed8; --blue-light:   #dbeafe;
   --amber:  #d97706; --amber-light:  #fef3c7;
   --teal:   #0e7490; --teal-light:   #cffafe;
@@ -20,7 +22,7 @@
   --text: #1e293b; --muted: #64748b; --border: #e2e8f0;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+body { font-family: var(--sans); background: var(--bg); color: var(--text); min-height: 100vh; }
 
 /* ── HERO ── */
 .hero {
@@ -41,7 +43,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
   display: inline-block;
   background: rgba(255,255,255,0.12);
   color: #bfdbfe;
-  font-family: 'DM Mono', monospace;
+  font-family: var(--mono);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   padding: 5px 14px;
@@ -49,7 +51,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
   margin-bottom: 20px;
 }
 .hero h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--serif);
   font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: 900;
   line-height: 1.15;
@@ -64,7 +66,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
   line-height: 1.65;
 }
 .hero-stats { display: flex; justify-content: center; gap: 36px; flex-wrap: wrap; }
-.stat-num { font-family: 'DM Mono', monospace; font-size: 1.6rem; color: #fff; }
+.stat-num { font-family: var(--mono); font-size: 1.6rem; color: #fff; }
 .stat-label { font-size: 0.75rem; color: #64748b; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.06em; }
 
 /* ── LAYOUT ── */
@@ -72,9 +74,9 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
 
 .section { margin-bottom: 48px; }
 .section-header { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; }
-.section-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--navy); }
+.section-title { font-family: var(--serif); font-size: 1.25rem; color: var(--navy); }
 .section-count {
-  font-family: 'DM Mono', monospace;
+  font-family: var(--mono);
   font-size: 0.7rem;
   color: var(--muted);
   letter-spacing: 0.08em;
@@ -126,7 +128,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
 .c-orange .card-icon { background: var(--orange-light); }
 
 .card-tag {
-  font-family: 'DM Mono', monospace;
+  font-family: var(--mono);
   font-size: 0.68rem;
   padding: 2px 8px;
   border-radius: 8px;
@@ -143,7 +145,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
 .c-orange .card-tag { background: var(--orange-light); color: var(--orange); }
 
 .card h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--serif);
   font-size: 1.05rem;
   color: var(--navy);
   line-height: 1.35;
@@ -166,7 +168,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--t
 .card-footer span {
   font-size: 0.75rem;
   color: var(--muted);
-  font-family: 'DM Mono', monospace;
+  font-family: var(--mono);
 }
 .arrow {
   width: 26px; height: 26px;
@@ -203,11 +205,11 @@ footer {
     <p>All revision packs in one place — click any card to open the full interactive pack.</p>
     <div class="hero-stats">
       <div>
-        <div class="stat-num">14</div>
+        <div class="stat-num">13</div>
         <div class="stat-label">Revision Packs</div>
       </div>
       <div>
-        <div class="stat-num">3</div>
+        <div class="stat-num">2</div>
         <div class="stat-label">Sections</div>
       </div>
       <div>
@@ -219,28 +221,6 @@ footer {
 </header>
 
 <main class="main">
-
-  <!-- ── EXAM PREP ── -->
-  <section class="section">
-    <div class="section-header">
-      <span class="section-title">Exam Prep</span>
-      <span class="section-count">1 pack</span>
-    </div>
-    <div class="section-rule"></div>
-    <div class="grid">
-
-      <a class="card c-amber" href="G10_DT_MockExam_Revision_Pack_3Lessons.html">
-        <div class="card-icon">📝</div>
-        <div>
-          <div class="card-tag">Mock Exam</div>
-          <h2>G10 Mock Exam Revision Sprint</h2>
-        </div>
-        <p>A focused 3-lesson sprint covering everything you need before your mock. Structured timings, activities, and exam technique tips.</p>
-        <div class="card-footer"><span>3 lessons</span><div class="arrow">→</div></div>
-      </a>
-
-    </div>
-  </section>
 
   <!-- ── CORE TECHNOLOGY & MATERIALS ── -->
   <section class="section">
@@ -399,7 +379,7 @@ footer {
 </main>
 
 <footer>
-  GCSE Design &amp; Technology · Revision Hub · 14 packs
+  GCSE Design &amp; Technology · Revision Hub · 13 packs
 </footer>
 
 </body>
